@@ -1,0 +1,101 @@
+/* Global */
+body {
+    background-color: #22303f;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Section Spacing */
+.about-section {
+    padding: 60px 0;
+}
+
+/* Profile Left Panel */
+.profile-img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.name {
+    color: #00cba9;
+    margin-top: 10px;
+}
+
+.role {
+    color: #cccccc;
+}
+
+.social-icons a {
+    color: #fff;
+    margin: 0 5px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #00cba9;
+}
+
+.btn-group .btn {
+    margin: 5px;
+}
+
+/* Info Text */
+.info h2 {
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.info p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.info-list {
+    list-style: none;
+    padding: 0;
+}
+
+.info-list li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.info-list span {
+    font-weight: bold;
+    color: #00cba9;
+    width: 100px;
+    display: inline-block;
+}
+
+/* Stats */
+.stats {
+    margin-top: 30px;
+}
+
+.stat-box {
+    background-color: #1b2a37;
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.stat-box h3 {
+    font-size: 32px;
+    color: #00cba9;
+    margin-bottom: 5px;
+}
+
+.stat-box p {
+    margin: 0;
+    color: #bbbbbb;
+}
+
+
+
+
+
+
+

@@ -1,0 +1,240 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #1e2a38;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+/* Layout */
+.wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar (Fixed) */
+.sidebar {
+  width: 300px;
+  background-color: #2f3e4d;
+  padding: 30px 20px;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  overflow-y: auto;
+  text-align: center;
+}
+
+.sidebar img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.sidebar h2 {
+  color: #00cba9;
+  margin-bottom: 5px;
+}
+
+.sidebar p {
+  color: #eee;
+  margin-bottom: 20px;
+}
+
+.social-icons {
+  margin-bottom: 15px;
+}
+
+.social-icons a {
+  color: #fff;
+  margin: 0 6px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00cba9;
+}
+
+.buttons {
+  margin-top: 10px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 18px;
+  background-color: #00cba9;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+}
+
+.btn:hover {
+  background-color: #009f88;
+}
+
+.btn.outline:hover {
+  background-color: #00cba9;
+  color: #fff;
+  border-color: #00cba9;
+}
+
+/* Main Content */
+.content {
+  margin-left: 300px;
+  padding: 40px;
+  flex: 1;
+}
+
+/* About Section */
+.about-section h2 {
+  font-size: 24px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  margin-bottom: 25px;
+}
+
+/* Info Grid */
+.info-grid {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.info-grid ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-grid li {
+  margin-bottom: 10px;
+}
+
+.info-grid span {
+  color: #00cba9;
+  font-weight: bold;
+  display: inline-block;
+  width: 100px;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background-color: #2e3b4e;
+  padding: 20px;
+  text-align: center;
+  border-radius: 6px;
+  flex: 1 1 150px;
+}
+
+.stat-box h3 {
+  font-size: 28px;
+  color: #00cba9;
+  margin: 0;
+}
+
+.stat-box p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+.skills-section {
+  margin-top: 60px;
+}
+
+.section-title {
+  font-size: 24px;
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.skill-box {
+  flex: 1;
+  min-width: 250px;
+}
+
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: #2f3e4d;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  border-radius: 4px;
+}
+
+/* Skill Colors and Widths */
+.progress.html {
+  width: 95%;
+  background-color: #00cba9;
+}
+
+.progress.css {
+  width: 85%;
+  background-color: #f2c000;
+}
+
+.progress.php {
+  width: 90%;
+  background-color: #ff3366;
+}
+
+.progress.js {
+  width: 90%;
+  background-color: #ff3366;
+}
+
+.progress.angular {
+  width: 95%;
+  background-color: #00cba9;
+}
+
+.progress.wordpress {
+  width: 85%;
+  background-color: #3399ff;
+}
+
+
+
+
